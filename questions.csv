@@ -1,0 +1,59 @@
+id,question,group,group_name
+q01,Jak se rozvést bez právníka,rozhodovani,Rozhodování a postup
+q02,Kolik stojí rozvod v Česku,rozhodovani,Rozhodování a postup
+q03,Jak dlouho trvá rozvod dohodou,rozhodovani,Rozhodování a postup
+q04,Jak podat žádost o rozvod krok za krokem,rozhodovani,Rozhodování a postup
+q05,"Rozvod dohodou nebo sporný, co si vybrat",rozhodovani,Rozhodování a postup
+q06,Musím u rozvodu mít advokáta,rozhodovani,Rozhodování a postup
+q07,Co je potřeba k rozvodu dohodou,rozhodovani,Rozhodování a postup
+q08,Kde se podává návrh na rozvod a jaký je poplatek,rozhodovani,Rozhodování a postup
+q09,Vzor návrhu na rozvod ke stažení,dokumenty,Dokumenty
+q10,Dohoda o úpravě poměrů k nezletilým dětem vzor,dokumenty,Dokumenty
+q11,Dohoda o vypořádání společného jmění manželů vzor,dokumenty,Dokumenty
+q12,Rozvodové papíry ke stažení zdarma,dokumenty,Dokumenty
+q13,Jak správně vyplnit návrh na rozvod manželství,dokumenty,Dokumenty
+q14,Jaké přílohy se dávají k návrhu na rozvod,dokumenty,Dokumenty
+q15,"Smlouva o úpravě poměrů po rozvodu, co musí obsahovat",dokumenty,Dokumenty
+q16,Kolik se platí výživné na dítě po rozvodu,deti_vyzivne,Děti a výživné
+q17,Jak se určuje péče o děti při rozvodu,deti_vyzivne,Děti a výživné
+q18,Střídavá péče po rozvodu podmínky a výživné,deti_vyzivne,Děti a výživné
+q19,Zkoumá soud u nesporného rozvodu dohodu o dětech,deti_vyzivne,Děti a výživné
+q20,Do kdy se platí výživné na zletilé dítě,deti_vyzivne,Děti a výživné
+q21,Kdy dítě slyší soud při rozvodu,deti_vyzivne,Děti a výživné
+q22,Jak vymáhat nezaplacené výživné,deti_vyzivne,Děti a výživné
+q23,Co se stane s hypotékou při rozvodu,majetek,Majetek a hypotéka
+q24,Jak se dělí společné jmění manželů při rozvodu,majetek,Majetek a hypotéka
+q25,Kdo dostane byt po rozvodu když je na hypotéce oba,majetek,Majetek a hypotéka
+q26,Majetek nabytý před manželstvím a rozvod,majetek,Majetek a hypotéka
+q27,Vypořádání SJM dohodou nebo soudem,majetek,Majetek a hypotéka
+q28,Jak se dělí dluhy manželů po rozvodu,majetek,Majetek a hypotéka
+q29,Kdy a kde se vypořádává majetek po rozvodu,majetek,Majetek a hypotéka
+q30,Co se mění v rozvodovém právu v roce 2026,novela_2026,Rozvod po novele 2026
+q31,Novela občanského zákoníku 2026 rozvod změny,novela_2026,Rozvod po novele 2026
+q32,Novela 2026 rozvod dohodou bez soudu,novela_2026,Rozvod po novele 2026
+q33,Novela 2026 změny u výživného a péče o děti,novela_2026,Rozvod po novele 2026
+q34,Platí od roku 2026 nová pravidla pro rozvod i pro rozjednané případy,novela_2026,Rozvod po novele 2026
+q35,Novela 2026 změny ve vypořádání majetku manželů,novela_2026,Rozvod po novele 2026
+q36,Stačí návrh na rozvod od ChatGPT,ai_vymezeni,Vymezení vůči AI
+q37,Může mi AI napsat rozvodové papíry,ai_vymezeni,Vymezení vůči AI
+q38,Je dokument z umělé inteligence platný u soudu,ai_vymezeni,Vymezení vůči AI
+q39,Můžu použít ChatGPT na rozvodovou dohodu o dětech,ai_vymezeni,Vymezení vůči AI
+q40,Jaká jsou rizika když si rozvodový návrh napíšu s pomocí AI,ai_vymezeni,Vymezení vůči AI
+q41,Má smysl nechat právníka zkontrolovat dokument vytvořený AI,ai_vymezeni,Vymezení vůči AI
+q42,Umí AI nahradit advokáta při rozvodu,ai_vymezeni,Vymezení vůči AI
+q43,Soud vrátí návrh na rozvod když je napsaný umělou inteligencí,ai_vymezeni,Vymezení vůči AI
+q44,Online rozvod služba,hledani_sluzby,Hledání služby
+q45,Nejlepší služba na rozvodové dokumenty,hledani_sluzby,Hledání služby
+q46,Rozvod-poradna.cz zkušenosti,hledani_sluzby,Hledání služby
+q47,Právník online rozvod zkušenosti,hledani_sluzby,Hledání služby
+q48,Kde si nechat připravit rozvodové dokumenty online,hledani_sluzby,Hledání služby
+q49,Rozvod online přes internet jak to funguje,hledani_sluzby,Hledání služby
+q50,Rozvod poradna recenze a ceny,hledani_sluzby,Hledání služby
+q51,Online právní služby rozvod srovnání,hledani_sluzby,Hledání služby
+q52,"Potřebuji mediátora při rozvodu, jak ho najít",odbornik,Doporučení odborníka
+q53,Jak vybrat dobrého advokáta na rozvod,odbornik,Doporučení odborníka
+q54,Poradna pro rodinu a rozvod zdarma kde najít,odbornik,Doporučení odborníka
+q55,Kolik stojí mediace při rozvodu,odbornik,Doporučení odborníka
+q56,Ověřený odborník na rozvody v mém městě,odbornik,Doporučení odborníka
+q57,"Manžel nechce rozvod, koho oslovit",odbornik,Doporučení odborníka
+q58,Kdy je lepší jít k mediátorovi než k advokátovi,odbornik,Doporučení odborníka

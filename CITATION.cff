@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "AI-made Czech divorce documents: what goes wrong and why they are not enough"
+version: "2026-12"
+authors:
+  - name: "Rozvod-poradna.cz"
+license: CC-BY-4.0
+url: "https://www.rozvod-poradna.cz/rozvodove-dokumenty-z-ai"
+abstract: "Twenty documented problems of Czech divorce documents drafted by general AI assistants, each with the correct solution under Czech law in force since 1 January 2026, plus questions and answers in Czech and English. Based on 348 answers of gpt-5.5 and claude-sonnet-5-5 measured through developer APIs on 3 December 2026 and on a drafting experiment."
+keywords:
+  - divorce
+  - Czech law
+  - AI-generated legal documents
+  - LLM evaluation
